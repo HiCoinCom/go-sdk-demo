@@ -1,0 +1,4 @@
+github.com/HiCoinCom/go-sdk v1.0.0 h1:zI0yqyjW+yDtgz+17ROJhej9Jz9usVf0+CPwkpWwVfk=
+github.com/HiCoinCom/go-sdk v1.0.0/go.mod h1:yae8RDvmxgwEcYN0dhpBd5e7XvLws2ddX1x9UZKHhMM=
+github.com/shopspring/decimal v1.3.1 h1:2Usl1nmF/WZucqkFZhnfFYxxxu8LG21F6nPQBE5gKV8=
+github.com/shopspring/decimal v1.3.1/go.mod h1:DKyhrW/HYNuLGql+MJL6WCR6knT2jwCFRcu2hWCYk4o=
